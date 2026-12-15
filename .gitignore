@@ -1,0 +1,17 @@
+# Data is confidential and never committed
+data/
+*.csv
+*.xlsx
+*.parquet
+config/*.local.json
+output/
+
+# Synthetic sample only (made by examples/make_synthetic.py, no real data)
+!examples/raw/site_a/video_1_trajectory.csv
+!examples/raw/site_a/video_2_trajectory.csv
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "dronevalid: drone-based ground truth pipeline for validating traffic speed data"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Kyaw
+    given-names: Phyo Pyae Pyae
+    affiliation: "Department of Civil Engineering, Chulalongkorn University"
+preferred-citation:
+  type: conference-paper
+  title: "Comparison of Speed Estimation Methods at Signalized Intersection Using Drone Trajectory Data"
+  authors:
+    - family-names: Kyaw
+      given-names: Phyo Pyae Pyae
+      affiliation: "Department of Civil Engineering, Chulalongkorn University"
+    - family-names: Narupiti
+      given-names: Sorawit
+      affiliation: "Department of Civil Engineering, Chulalongkorn University"
+  collection-title: "Proceedings of the 19th ATRANS Annual Conference: Young Researcher's Forum (AYRF 2026)"
+  conference:
+    name: "19th ATRANS Annual Conference: Young Researcher's Forum (AYRF 2026)"
+    city: Bangkok
+    country: TH
+    date-start: 2026-08-28
+    date-end: 2026-08-28
+  year: 2026
+  notes: "Paper No. AYRF2026-029. Best Paper Award, AYRF 2026."
+references:
+  - type: thesis
+    title: "Evaluating the Accuracy and Reliability of Commercially Available Traffic Data Using Drone-Based Ground Truth"
+    authors:
+      - family-names: Kyaw
+        given-names: Phyo Pyae Pyae
+    thesis-type: "M.Eng. thesis"
+    institution:
+      name: "Chulalongkorn University"
+    year: 2026
